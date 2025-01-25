@@ -14,6 +14,8 @@ The screenshot shows the main menu of our expert system.
 ![image](https://github.com/user-attachments/assets/3aaed6f9-9eba-48de-a55e-7a2d8c59ece8)
 Once selected, the user is asked for the error code given to them by the BSOD. The user is then presented with an array of solutions and is questioned whether their issue has been resolved, this continues until the user replies with the word "yes".
 
+### Option 2- GPU troubleshooting
+![image](https://github.com/user-attachments/assets/d2c6f060-e8f7-4111-b40e-6ed2a93d2f7f)
 
 
 ### Option 3 - Display errors
@@ -22,8 +24,6 @@ Once selected, the user is asked for the error code given to them by the BSOD. T
 The Display troubleshooting menu 
 
 ### Option 4 - Motherboard Beep Codes troubleshooting
-![image](https://github.com/user-attachments/assets/6f08e943-b74e-45df-ace5-18be3fd95f62)
-
 
 ### Option 5 - Crashes and DLL Errors
 
