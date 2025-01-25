@@ -22,6 +22,8 @@ Once selected, the user is asked for the error code given to them by the BSOD. T
 The Display troubleshooting menu 
 
 ### Option 4 - Motherboard Beep Codes troubleshooting
+![image](https://github.com/user-attachments/assets/6f08e943-b74e-45df-ace5-18be3fd95f62)
+
 
 ### Option 5 - Crashes and DLL Errors
 
