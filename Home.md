@@ -24,28 +24,69 @@ Once selected, the user is asked for the error code given to them by the BSOD. T
 The Display troubleshooting menu 
 
 ### Option 4 - Motherboard Beep Codes troubleshooting
+![image](https://github.com/user-attachments/assets/659ae8cb-9f87-44dc-ada5-2fb5710892fb)
+
 
 ### Option 5 - Crashes and DLL Errors
+![image](https://github.com/user-attachments/assets/8e04deaa-37bf-4131-bfee-4c2d6688127f)
+
 
 ### Option 6 - DirectX compatability errors troubleshooting
+![image](https://github.com/user-attachments/assets/4b2b5764-2b6d-4f40-b073-d955424e0b07)
 
 ### Option 7 - Network errors
+![image](https://github.com/user-attachments/assets/6274c08e-5ce1-4d87-9ee8-aad034a37ad4)
 
 ### Option 7-1: Weak Wi-Fi signal
+![image](https://github.com/user-attachments/assets/8669af2a-cf10-4e5c-a11d-b8b26fa86eca)
 
 ### Option 7-2: High latency
+![image](https://github.com/user-attachments/assets/a44b79a2-72e3-41af-a9ce-6d08537b1be1)
 
 ### Option 7-3: Unable to access website
+![image](https://github.com/user-attachments/assets/a33409c5-ff70-42f4-9a31-b0d11e5994de)
 
 ### Option 7-4: Slow download speed
+![image](https://github.com/user-attachments/assets/53bc4ffe-eb2f-40c2-a94c-65973de1ab06)
 
 ### Option 7-5: Inconsistent connection
+![image](https://github.com/user-attachments/assets/470307e9-c858-4199-813c-5a88a74c6b70)
 
-###Option 7-6: Missing Wi-Fi Option
+### Option 7-6: Missing Wi-Fi Option
+![image](https://github.com/user-attachments/assets/7a81fd72-b51b-4dcc-ae9a-5cb6f61280cb)
 
 ### Option 8 - General Troubleshooting Wizard
 
-### Option 9 - Malware and Virus removal
+### Option 8-1: Low FPS in games
+![image](https://github.com/user-attachments/assets/ec42438a-a173-43c7-af88-49f1a9d772b2)
+
+### Option 8-2: Lag/Slow PC
+![image](https://github.com/user-attachments/assets/b80813bc-8309-4ace-b1e6-84dfb5a283f5)
+
+### Option 9 - Malware and Virus removal: Virus
+![image](https://github.com/user-attachments/assets/6d14340e-df92-454d-b31b-3c9ca13a9639)
+
+### Option 9 - Malware and Virus removal: Popups
+![image](https://github.com/user-attachments/assets/7c7cba63-eff2-49e5-bda0-059bd0df6df0)
+
+### Option 9 - Malware and Virus removal: Scareware
+![image](https://github.com/user-attachments/assets/c1618b86-aefd-4497-924b-600499166ac1)
+
+### Option 9 - Malware and Virus removal: Ransomware
+![image](https://github.com/user-attachments/assets/cd89d3ff-c63b-458b-adee-73f659659323)
+
+### Option 9 - Malware and Virus removal: Adware
+![image](https://github.com/user-attachments/assets/ab64231d-274c-4eae-a208-6d24283bb14f)
+
+### Option 9 - Malware and Virus removal: Keylogger
+![image](https://github.com/user-attachments/assets/9d105cf3-01f4-42fb-9fa2-066974e3143d)
+
+### Option 9 - Malware and Virus removal: Rootkits
+![image](https://github.com/user-attachments/assets/3fef5b88-f23d-49a8-b430-c15ec6d09411)
+
+### Option 9 - Malware and Virus removal: Trojan
+![image](https://github.com/user-attachments/assets/7e1e5523-c14c-453b-9e87-1322055fe4c9)
+
 
 
 
