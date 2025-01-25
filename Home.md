@@ -55,8 +55,6 @@ The Display troubleshooting menu
 ### Option 7-6: Missing Wi-Fi Option
 ![image](https://github.com/user-attachments/assets/7a81fd72-b51b-4dcc-ae9a-5cb6f61280cb)
 
-### Option 8 - General Troubleshooting Wizard
-
 ### Option 8-1: Low FPS in games
 ![image](https://github.com/user-attachments/assets/ec42438a-a173-43c7-af88-49f1a9d772b2)
 
