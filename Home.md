@@ -1,6 +1,6 @@
 # Welcome to the CO652-Knowledge-based-systems-collaborative wiki!
 
-## Introduction
+## **Introduction**
 
 This is the wiki of our PC support Expert system where we shall demonstrate our testing below. Our expert system consists of 9 main options that the user is able to select. 
 
@@ -29,23 +29,19 @@ The Display troubleshooting menu
 
 ### Option 7 - Network errors
 
-#### Option 7-1
+### Option 7-1: Weak Wi-Fi signal
 
-#### Option 7-2
+### Option 7-2: High latency
 
-#### Option 7-3
+### Option 7-3: Unable to access website
 
-#### Option 7-4
+### Option 7-4: Slow download speed
 
-#### Option 7-5
+### Option 7-5: Inconsistent connection
 
-#### Option 7-6
+###Option 7-6: Missing Wi-Fi Option
 
 ### Option 8 - General Troubleshooting Wizard
-
-### Option 8-1
-
-### Option 8-2
 
 ### Option 9 - Malware and Virus removal
 
