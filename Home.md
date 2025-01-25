@@ -43,6 +43,10 @@ The Display troubleshooting menu
 
 ### Option 8 - General Troubleshooting Wizard
 
+### Option 8-1
+
+### Option 8-2
+
 ### Option 9 - Malware and Virus removal
 
 
