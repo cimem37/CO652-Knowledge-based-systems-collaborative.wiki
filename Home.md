@@ -16,10 +16,34 @@ Once selected, the user is asked for the error code given to them by the BSOD. T
 
 
 
-### Option 3 - Display troubleshooting
+### Option 3 - Display errors
 ![image](https://github.com/user-attachments/assets/b1a48403-dd81-41b8-afeb-2596e61f7858)
 
+The Display troubleshooting menu 
 
+### Option 4 - Motherboard Beep Codes troubleshooting
+
+### Option 5 - Crashes and DLL Errors
+
+### Option 6 - DirectX compatability errors troubleshooting
+
+### Option 7 - Network errors
+
+#### Option 7-1
+
+#### Option 7-2
+
+#### Option 7-3
+
+#### Option 7-4
+
+#### Option 7-5
+
+#### Option 7-6
+
+### Option 8 - General Troubleshooting Wizard
+
+### Option 9 - Malware and Virus removal
 
 
 
