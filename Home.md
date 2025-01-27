@@ -16,12 +16,12 @@ Once selected, the user is asked for the error code given to them by the BSOD. T
 
 ### Option 2- GPU troubleshooting
 ![image](https://github.com/user-attachments/assets/d2c6f060-e8f7-4111-b40e-6ed2a93d2f7f)
-
+The user is asked about 
 
 ### Option 3 - Display errors
 ![image](https://github.com/user-attachments/assets/b1a48403-dd81-41b8-afeb-2596e61f7858)
 
-The Display troubleshooting menu 
+The Display troubleshooting menu option presents the user with a series of yes and no questions, providing them with a solution after each response, with each solution becoming more and more technical.
 
 ### Option 4 - Motherboard Beep Codes troubleshooting
 ![image](https://github.com/user-attachments/assets/659ae8cb-9f87-44dc-ada5-2fb5710892fb)
@@ -29,6 +29,7 @@ The Display troubleshooting menu
 
 ### Option 5 - Crashes and DLL Errors
 ![image](https://github.com/user-attachments/assets/8e04deaa-37bf-4131-bfee-4c2d6688127f)
+
 
 
 ### Option 6 - DirectX compatability errors troubleshooting
