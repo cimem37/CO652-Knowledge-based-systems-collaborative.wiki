@@ -33,7 +33,7 @@ The Display troubleshooting menu option presents the user with a series of yes a
 
 
 ### Option 6 - DirectX compatability errors troubleshooting
-![image](https://github.com/user-attachments/assets/4b2b5764-2b6d-4f40-b073-d955424e0b07)
+![image](https://github.com/user-attachments/assets/8e533d94-83b4-44f2-a599-9aa7f30000b1)
 
 ### Option 7 - Network errors
 ![image](https://github.com/user-attachments/assets/6274c08e-5ce1-4d87-9ee8-aad034a37ad4)
